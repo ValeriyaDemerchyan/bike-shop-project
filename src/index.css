@@ -1,0 +1,52 @@
+.card {
+  width: 225px;
+  min-height: 350px;
+  box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column; /* Размещаем элементы в колонку */
+  border-radius: 4px;
+  transition: 0.2s;
+  position: relative;
+  justify-content: space-around;
+  align-content: center;
+}
+
+.cardList {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+/* .card__description{
+  
+} */
+
+.card__image{
+  border-radius: 4px;
+  padding: 5px;
+  width: 150px;
+  box-sizing: border-box;
+}
+
+.cartImage {
+  width: 20px;
+  height: 20px;
+}
+
+.cartList{
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.error {
+  color: red;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.input-error {
+  color: red;
+  border-bottom: 1px solid red;
+
+}
